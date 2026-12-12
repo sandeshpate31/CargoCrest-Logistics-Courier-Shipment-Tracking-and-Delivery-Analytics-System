@@ -1,0 +1,43 @@
+=== CARGOCREST CASE STUDY 37 - EXECUTION & ANALYTICS EVIDENCE ===
+ETL Run 1 Diagnostics: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 11, 'missing_delivery_dates_imputed': 47, 'clean_rows': 1139, 'db_shipment_count': 1139}
+ETL Run 2 Diagnostics (Idempotency Check - Zero Duplicates): {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 11, 'missing_delivery_dates_imputed': 47, 'clean_rows': 1139, 'db_shipment_count': 1139}
+
+--- 1. HUB THROUGHPUT & BOTTLENECKS (SQL VIEW + CTE + WINDOW RANK & RUNNING TOTAL) ---
+Rank  1 | DEL-OKH | Okhla Industrial Hub         | Total: 263 | Avg/Day:  8.77 | Cap: 85 | Delay%: 34.60% | Cumul:  263 | Status: CRITICAL BOTTLENECK
+Rank  2 | DEL-IGI | IGI Airport Cargo Hub        | Total: 184 | Avg/Day:  6.13 | Cap: 95 | Delay%: 34.78% | Cumul:  447 | Status: CRITICAL BOTTLENECK
+Rank  3 | DEL-DWK | Dwarka Sector 21 Hub         | Total: 134 | Avg/Day:  4.47 | Cap: 80 | Delay%: 10.45% | Cumul:  581 | Status: OPTIMAL
+Rank  4 | DEL-ROH | Rohini Sector 18 Hub         | Total: 110 | Avg/Day:  3.67 | Cap: 75 | Delay%: 14.55% | Cumul:  691 | Status: OPTIMAL
+Rank  5 | DEL-KRN | Karol Bagh Central Hub       | Total:  87 | Avg/Day:  3.00 | Cap: 65 | Delay%: 16.09% | Cumul:  778 | Status: MODERATE BOTTLENECK
+Rank  6 | DEL-NEP | Nehru Place Express Hub      | Total:  81 | Avg/Day:  2.89 | Cap: 70 | Delay%:  7.41% | Cumul:  859 | Status: OPTIMAL
+Rank  7 | DEL-LPN | Laxmi Nagar East Hub         | Total:  85 | Avg/Day:  2.83 | Cap: 60 | Delay%: 16.47% | Cumul:  944 | Status: MODERATE BOTTLENECK
+Rank  8 | DEL-SHD | Shahdara Terminal Hub        | Total:  60 | Avg/Day:  2.73 | Cap: 55 | Delay%: 11.67% | Cumul: 1004 | Status: OPTIMAL
+Rank  9 | DEL-AZD | Azadpur Mandi Freight Hub    | Total:  69 | Avg/Day:  2.46 | Cap: 80 | Delay%: 15.94% | Cumul: 1073 | Status: MODERATE BOTTLENECK
+Rank 10 | DEL-VSK | Vasant Kunj Distribution Hub | Total:  66 | Avg/Day:  2.44 | Cap: 65 | Delay%:  7.58% | Cumul: 1139 | Status: OPTIMAL
+
+--- 2. SQL VIEW vs PANDAS CROSS-CHECK VERIFICATION ---
+hub_code                     hub_name  total_shipments  avg_shipments_per_day  delay_rate_pct   bottleneck_status  pandas_total  pandas_avg_per_day  exact_match
+ DEL-OKH         Okhla Industrial Hub              263                   8.77           34.60 CRITICAL BOTTLENECK           263                8.77         True
+ DEL-IGI        IGI Airport Cargo Hub              184                   6.13           34.78 CRITICAL BOTTLENECK           184                6.13         True
+ DEL-DWK         Dwarka Sector 21 Hub              134                   4.47           10.45             OPTIMAL           134                4.47         True
+ DEL-ROH         Rohini Sector 18 Hub              110                   3.67           14.55             OPTIMAL           110                3.67         True
+ DEL-KRN       Karol Bagh Central Hub               87                   3.00           16.09 MODERATE BOTTLENECK            87                3.00         True
+ DEL-NEP      Nehru Place Express Hub               81                   2.89            7.41             OPTIMAL            81                2.89         True
+ DEL-LPN         Laxmi Nagar East Hub               85                   2.83           16.47 MODERATE BOTTLENECK            85                2.83         True
+ DEL-SHD        Shahdara Terminal Hub               60                   2.73           11.67             OPTIMAL            60                2.73         True
+ DEL-AZD    Azadpur Mandi Freight Hub               69                   2.46           15.94 MODERATE BOTTLENECK            69                2.46         True
+ DEL-VSK Vasant Kunj Distribution Hub               66                   2.44            7.58             OPTIMAL            66                2.44         True
+
+--- 3. WEATHER IMPACT ON DELIVERY DELAYS (OPEN-METEO + MULTI-TABLE JOIN) ---
+Weather: HEAVY_RAIN  | Vehicle: BIKE  | Shipments:  54 | Avg Delay: 13.16 hrs
+Weather: HEAVY_RAIN  | Vehicle: TRUCK | Shipments:  54 | Avg Delay: 12.90 hrs
+Weather: CLEAR       | Vehicle: VAN   | Shipments: 263 | Avg Delay:  9.77 hrs
+Weather: RAIN        | Vehicle: VAN   | Shipments:  62 | Avg Delay:  9.54 hrs
+Weather: HEAVY_RAIN  | Vehicle: VAN   | Shipments:  80 | Avg Delay:  8.60 hrs
+Weather: CLEAR       | Vehicle: TRUCK | Shipments: 245 | Avg Delay:  8.58 hrs
+Weather: CLEAR       | Vehicle: BIKE  | Shipments: 265 | Avg Delay:  8.48 hrs
+Weather: RAIN        | Vehicle: BIKE  | Shipments:  55 | Avg Delay:  7.96 hrs
+Weather: RAIN        | Vehicle: TRUCK | Shipments:  61 | Avg Delay:  5.19 hrs
+
+--- 4. INDEX OPTIMIZATION: EXPLAIN QUERY PLAN BEFORE vs AFTER ---
+BEFORE INDEX: SCAN shipments
+AFTER INDEX : SEARCH shipments USING INDEX idx_shipments_hub_status_date (hub_id=? AND status=? AND shipment_date>?)

@@ -1,0 +1,61 @@
+2026-12-11 11:38:25 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 11:38:25 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 18:40:53 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 18:40:53 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 18:41:20 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-11 18:41:20 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-11 18:41:21 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-11 18:41:21 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-11 18:41:21 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1150
+2026-12-11 18:54:54 | INFO     | cli | CLI created shipment CC-DEL-2026101 (ID=10259)
+2026-12-11 18:57:13 | INFO     | cli | CLI updated shipment CC-DEL-20260003 to PENDING
+2026-12-11 18:57:49 | INFO     | cli | CLI deleted shipment CC-DEL-2026101
+2026-12-11 18:58:35 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 18:58:35 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 18:59:31 | INFO     | cli | CLI created shipment 2026101 (ID=10260)
+2026-12-11 18:59:34 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 18:59:34 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 19:04:31 | INFO     | cli | Registered BIKE vehicle 2026101 (ID=181)
+2026-12-11 19:31:22 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 19:31:22 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 19:31:29 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-11 19:31:29 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-11 19:31:30 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-11 19:31:30 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-11 19:31:30 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1151
+2026-12-11 19:32:42 | INFO     | cli | CLI created shipment CC-DEL-2026102 (ID=11401)
+2026-12-11 19:34:17 | ERROR    | cli | CLI update shipment error: Failed to update shipment CC-DEL-2026102: CHECK constraint failed: status IN ('PENDING', 'IN_TRANSIT', 'DELIVERED', 'DELAYED', 'LOST')
+2026-12-11 19:36:57 | INFO     | cli | CLI updated shipment CC-DEL-2026102 to IN_TRANSIT
+2026-12-11 19:38:39 | INFO     | cli | Registered BIKE vehicle DL01C8890 (ID=202)
+2026-12-11 20:40:06 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 20:40:07 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 20:40:24 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-11 20:40:24 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-11 20:40:25 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-11 20:40:25 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-11 20:40:25 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1152
+2026-12-11 20:51:34 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-11 20:51:34 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-11 20:51:35 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-11 20:51:35 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-11 20:51:35 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1152
+2026-12-11 20:53:08 | INFO     | cli | CLI created shipment CC-DEL-2026103 (ID=13682)
+2026-12-11 20:56:33 | ERROR    | cli | CLI update shipment error: Failed to update shipment CC-DEL-2026103: CHECK constraint failed: status IN ('PENDING', 'IN_TRANSIT', 'DELIVERED', 'DELAYED', 'LOST')
+2026-12-11 21:02:10 | INFO     | cli | CLI updated shipment CC-DEL-2026103 to DELIVERED
+2026-12-11 21:05:37 | INFO     | cli | CLI deleted shipment CC-DEL-2026103
+2026-12-11 21:07:05 | ERROR    | cli | Vehicle registration failed: Failed to add vehicle RAHUL DESHPANDE: CHECK constraint failed: fuel_type IN ('PETROL', 'DIESEL', 'ELECTRIC', 'CNG')
+2026-12-11 21:15:31 | INFO     | cli | Registered VAN vehicle DL01C1020 (ID=223)
+2026-12-11 21:30:14 | ERROR    | cli | Vehicle registration failed: invalid literal for int() with base 10: 'V'
+2026-12-11 21:37:51 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-11 21:37:51 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-11 21:37:54 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-11 21:37:54 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-11 21:37:55 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-11 21:37:55 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-11 21:37:55 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1152
+2026-12-11 21:39:26 | INFO     | cli | CLI created shipment CC-DEL-2026103 (ID=14823)
+2026-12-11 21:40:21 | INFO     | cli | CLI updated shipment CC-DEL-2026103 to DELIVERED
+2026-12-11 21:41:41 | ERROR    | cli | Vehicle registration failed: Failed to add vehicle DL01C1005: UNIQUE constraint failed: vehicles.registration_no
+2026-12-11 21:43:12 | INFO     | cli | CLI deleted shipment CC-DEL-20260783
+2026-12-11 21:44:59 | ERROR    | cli | Vehicle registration failed: Failed to add vehicle DL01C1016: UNIQUE constraint failed: vehicles.registration_no
+2026-12-11 21:47:07 | INFO     | cli | Registered BIKE vehicle DL01C9901 (ID=244)

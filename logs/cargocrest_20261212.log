@@ -1,0 +1,54 @@
+2026-12-12 12:43:18 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-12 12:43:18 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-12 12:43:29 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 12:43:29 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-12 12:43:29 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 12:43:30 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-12 12:43:30 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1153
+2026-12-12 12:45:10 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 12:45:10 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 12:45:10 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 12:45:10 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 12:45:10 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 12:45:10 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 12:45:10 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 12:45:11 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 12:45:11 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 12:45:11 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 12:46:52 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-12 12:46:52 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-12 12:55:30 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 12:55:30 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-12 12:55:31 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 12:55:31 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-12 12:55:31 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1153
+2026-12-12 14:21:12 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 14:21:12 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 14:21:12 | WARNING  | etl | Open-Meteo API unreachable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.6139&longitude=77.209&daily=temperature_2m_max%2Cprecipitation_sum%2Cwindspeed_10m_max&timezone=Asia%2FKolkata&start_date=2026-11-01&end_date=2026-11-30 (Caused by NameResolutionError("HTTPSConnection(host='api.open-meteo.com', port=443): Failed to resolve 'api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)"))); using deterministic Delhi fallback.
+2026-12-12 14:21:12 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 14:21:12 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 14:21:12 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 14:21:12 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 14:21:12 | WARNING  | etl | Open-Meteo API unreachable (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.6139&longitude=77.209&daily=temperature_2m_max%2Cprecipitation_sum%2Cwindspeed_10m_max&timezone=Asia%2FKolkata&start_date=2026-11-01&end_date=2026-11-30 (Caused by NameResolutionError("HTTPSConnection(host='api.open-meteo.com', port=443): Failed to resolve 'api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)"))); using deterministic Delhi fallback.
+2026-12-12 14:21:12 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 14:21:12 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 15:22:17 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 15:22:17 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 15:22:19 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 15:22:19 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 15:22:19 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 15:22:19 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 15:22:19 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1100, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 9, 'missing_delivery_dates_imputed': 35, 'clean_rows': 1041}
+2026-12-12 15:22:20 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 15:22:20 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 241, 'active_days': 30, 'bottleneck_count': 78, 'avg_delay_hours': 12.8701244813278, 'avg_shipments_per_day': 8.03}
+2026-12-12 15:22:20 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1041
+2026-12-12 15:23:56 | INFO     | seed | Initializing CargoCrest SQLite database at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/cargocrest.db
+2026-12-12 15:23:56 | INFO     | seed | Master tables seeded and raw CSV generated at /Users/sandeshpate/Documents/ITM PYTHON-02/PYTHON MINOR PROJECT/CargoCrest_CaseStudy37_SandeshPate_25/data/raw_shipments.csv
+2026-12-12 15:25:00 | INFO     | etl | Starting re-runnable ETL pipeline...
+2026-12-12 15:25:00 | INFO     | etl | Pandas cleaning summary: {'raw_rows': 1200, 'duplicates_removed': 50, 'invalid_hubs_removed': 0, 'invalid_weights_removed': 10, 'missing_delivery_dates_imputed': 38, 'clean_rows': 1140}
+2026-12-12 15:25:01 | INFO     | etl | Fetched 30 weather rows from Open-Meteo API.
+2026-12-12 15:25:01 | INFO     | etl | Top hub via Pandas groupby: {'hub_name': 'Okhla Industrial Hub', 'total_shipments': 259, 'active_days': 30, 'bottleneck_count': 85, 'avg_delay_hours': 13.21081081081081, 'avg_shipments_per_day': 8.63}
+2026-12-12 15:25:01 | INFO     | etl | ETL load completed. Total shipments in SQLite: 1153
+2026-12-12 15:27:16 | INFO     | cli | CLI created shipment CC-DEL-2026105 (ID=18244)
+2026-12-12 15:28:21 | INFO     | cli | CLI updated shipment CC-DEL-2026105 to DELAYED
+2026-12-12 15:28:56 | INFO     | cli | CLI deleted shipment CC-DEL-2026103
